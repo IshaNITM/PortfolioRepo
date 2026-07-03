@@ -150,7 +150,7 @@ export const experienceSection = {
 
 export const experience = [
   {
-    year: 'Jul 2025 — Present',
+    year: 'Jul 2025 — Jul 2026',
     role: 'Software Engineer',
     org: 'Sourcedotcom · Gurgaon, Haryana',
     summary:
